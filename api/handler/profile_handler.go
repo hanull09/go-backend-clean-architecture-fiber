@@ -14,7 +14,7 @@ func FetchProfile(service domain.ProfileUseCase) fiber.Handler {
 
 		profile, err := service.GetProfileByID(ctx, userID)
 		if err != nil {
-			return RespondError(c, err)
+			return respondError(c, err)
 		}
 
 		return c.Status(http.StatusOK).JSON(profile)

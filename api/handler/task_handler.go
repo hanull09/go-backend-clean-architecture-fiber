@@ -48,7 +48,7 @@ func FetchTask(service domain.TaskUseCase) fiber.Handler {
 
 		tasks, err := service.ListByUserID(ctx, userID, pageInfo.Start(), pageInfo.Limit)
 		if err != nil {
-			return RespondError(c, err)
+			return respondError(c, err)
 		}
 
 		return c.Status(http.StatusOK).JSON(tasks)

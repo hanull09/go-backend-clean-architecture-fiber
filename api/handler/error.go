@@ -8,7 +8,7 @@ import (
 	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
 )
 
-func RespondError(c fiber.Ctx, err error) error {
+func respondError(c fiber.Ctx, err error) error {
 	status := http.StatusInternalServerError
 
 	if errInfo, ok := errors.AsType[*domain.Error](err); ok {
