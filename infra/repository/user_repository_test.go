@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/ent/enttest"
+	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/enttest"
 	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/repository"
 	"github.com/stretchr/testify/assert"
 

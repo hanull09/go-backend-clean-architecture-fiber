@@ -4,8 +4,8 @@ import (
 	"context"
 
 	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/ent"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/ent/user"
+	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent"
+	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/user"
 )
 
 type userRepository struct {

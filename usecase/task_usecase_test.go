@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/mock"
 )
 
-func TestFetchByUserID(t *testing.T) {
+func TestFindAllByUserID(t *testing.T) {
 	mockTaskRepository := new(mocks.TaskRepository)
 	userID := domain.NewID()
 
@@ -39,7 +39,7 @@ func TestFetchByUserID(t *testing.T) {
 			Offset: offset,
 		}
 
-		mockTaskRepository.On("FetchByUserID", mock.Anything, &userID, offset, limit).Return(mockListTask, 1, nil).Once()
+		mockTaskRepository.On("FindAllByUserID", mock.Anything, &userID, offset, limit).Return(mockListTask, 1, nil).Once()
 
 		u := usecase.NewTaskUseCase(mockTaskRepository, time.Second*2)
 
@@ -54,7 +54,7 @@ func TestFetchByUserID(t *testing.T) {
 	})
 
 	t.Run("error", func(t *testing.T) {
-		mockTaskRepository.On("FetchByUserID", mock.Anything, &userID, 0, 10).Return(nil, 0, errors.New("unexpected")).Once()
+		mockTaskRepository.On("FindAllByUserID", mock.Anything, &userID, 0, 10).Return(nil, 0, errors.New("unexpected")).Once()
 
 		u := usecase.NewTaskUseCase(mockTaskRepository, time.Second*2)
 

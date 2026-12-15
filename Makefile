@@ -59,11 +59,11 @@ mock: ## Run Mockery
 
 ent-new: ## Create new ent schema (make ent-new name=User)
 	@echo Creating new ent schema
-	go run -mod=mod entgo.io/ent/cmd/ent new $(name)
+	go run -mod=mod entgo.io/ent/cmd/ent new --target infra/ent/schema $(name)
 
 ent-generate: ## Generate ent
 	@echo Genarating...
-	go generate ./ent
+	go generate ./infra/ent
 
 swag: ## Swag int
 	@echo swag init...
