@@ -11,7 +11,7 @@ import (
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
 	"github.com/google/uuid"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/user"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/user"
 )
 
 // UserCreate is the builder for creating a User entity.

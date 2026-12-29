@@ -5,12 +5,12 @@ package enttest
 import (
 	"context"
 
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent"
 	// required by schema hooks.
-	_ "github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/runtime"
+	_ "github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/runtime"
 
 	"entgo.io/ent/dialect/sql/schema"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/migrate"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/migrate"
 )
 
 type (

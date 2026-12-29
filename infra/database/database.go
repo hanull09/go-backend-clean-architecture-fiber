@@ -3,8 +3,8 @@ package database
 import (
 	"entgo.io/ent/dialect"
 	"fmt"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/config"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/config"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent"
 	_ "github.com/lib/pq"
 )
 

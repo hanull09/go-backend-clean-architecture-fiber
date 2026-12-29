@@ -6,9 +6,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/schema"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/task"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/user"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/schema"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/task"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/user"
 )
 
 // The init function reads all schema descriptors with runtime code

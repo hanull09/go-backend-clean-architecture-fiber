@@ -8,8 +8,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/predicate"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/task"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/predicate"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/task"
 )
 
 // TaskDelete is the builder for deleting a Task entity.

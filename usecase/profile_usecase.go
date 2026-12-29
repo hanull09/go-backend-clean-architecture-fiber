@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/domain"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent"
 )
 
 type profileUseCase struct {

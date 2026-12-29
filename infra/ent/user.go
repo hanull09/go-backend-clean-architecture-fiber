@@ -10,7 +10,7 @@ import (
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
 	"github.com/google/uuid"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/user"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/user"
 )
 
 // User is the model entity for the User schema.

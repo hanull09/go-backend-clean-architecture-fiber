@@ -12,8 +12,8 @@ import (
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/task"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/user"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/task"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/user"
 )
 
 // ent aliases to avoid import conflicts in user's code.

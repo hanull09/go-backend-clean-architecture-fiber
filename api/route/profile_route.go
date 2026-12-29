@@ -2,9 +2,9 @@ package route
 
 import (
 	"github.com/gofiber/fiber/v3"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/api/handler"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/api/middleware"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/api/handler"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/api/middleware"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/domain"
 )
 
 func NewProfileRouter(app fiber.Router, service domain.ProfileUseCase) {

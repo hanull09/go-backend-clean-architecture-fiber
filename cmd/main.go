@@ -17,11 +17,11 @@ import (
 	"github.com/gofiber/fiber/v3/middleware/logger"
 	"github.com/gofiber/fiber/v3/middleware/recover"
 	"github.com/gofiber/fiber/v3/middleware/requestid"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/api/route"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/config"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/database"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/repository"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/usecase"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/api/route"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/config"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/database"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/repository"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/usecase"
 )
 
 // @title          Fiber Backend API

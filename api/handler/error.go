@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"github.com/gofiber/fiber/v3"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/domain"
 )
 
 func respondError(c fiber.Ctx, err error) error {

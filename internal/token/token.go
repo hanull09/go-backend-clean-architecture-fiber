@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/domain"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/domain"
 
 	jwt "github.com/golang-jwt/jwt/v4"
 )

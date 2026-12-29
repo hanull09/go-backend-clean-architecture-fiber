@@ -10,8 +10,8 @@ import (
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
 	"github.com/google/uuid"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/task"
-	"github.com/janghanul090801/go-backend-clean-architecture-fiber/infra/ent/user"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/task"
+	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent/user"
 )
 
 // Task is the model entity for the Task schema.
