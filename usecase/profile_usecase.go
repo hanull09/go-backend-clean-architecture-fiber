@@ -2,10 +2,10 @@ package usecase
 
 import (
 	"context"
+	"errors"
 	"time"
 
 	"github.com/hanull09/go-backend-clean-architecture-fiber/domain"
-	"github.com/hanull09/go-backend-clean-architecture-fiber/infra/ent"
 )
 
 type profileUseCase struct {
@@ -26,8 +26,8 @@ func (pu *profileUseCase) GetProfileByID(c context.Context, userID *domain.ID) (
 
 	user, err := pu.userRepository.FindByID(ctx, userID)
 	if err != nil {
-		if ent.IsNotFound(err) {
-			return nil, domain.NewNotFoundError(err)
+		if _, ok := errors.AsType[domain.Error](err); ok {
+			return nil, err
 		}
 		return nil, domain.NewInternalServerError(err)
 	}

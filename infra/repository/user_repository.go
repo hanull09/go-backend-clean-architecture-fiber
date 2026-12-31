@@ -59,6 +59,9 @@ func (r *userRepository) FindByEmail(c context.Context, email string) (*domain.U
 func (r *userRepository) FindByID(c context.Context, id *domain.ID) (*domain.User, error) {
 	u, err := r.client.User.Get(c, *id)
 	if err != nil {
+		if ent.IsNotFound(err) {
+			return nil, domain.NewNotFoundError(err)
+		}
 		return nil, err
 	}
 
